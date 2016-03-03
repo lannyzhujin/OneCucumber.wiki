@@ -37,7 +37,7 @@ appium-doctor
 ```
 
 ##### - 连接Android真机或者模拟器
-    执行如下命令，可以看到通过USB端口连接的android真机或者已经启动成功的模拟器的deviceName
+执行如下命令，可以看到通过USB端口连接的android真机或者已经启动成功的模拟器的deviceName
 ```
  adb devices
 ```
