@@ -2,7 +2,7 @@
 ##### - Install ruby
     https://www.ruby-lang.org/en/downloads/
 
-##### - Install homebrew. see http://brew.sh/：
+##### - Install homebrew. see http://brew.sh/
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
