@@ -43,9 +43,12 @@ appium-doctor
  adb devices
 ```
  
- - 如果需要Onecucumber访问Oracle的话，[执行Ruby-oci8安装](http://stackoverflow.com/questions/11894194/how-to-install-ruby-oci8)。否则注释掉如下2个文件中的require 'oci8'
-   - OneCucumber/features/step_definitions/ios_simulator.rb
-   - OneCucumber/features/step_definitions/android_simulator.rb
+ - 如果需要Onecucumber访问Oracle的话，
+   - [执行Ruby-oci8安装](http://stackoverflow.com/questions/11894194/how-to-install-ruby-oci8)。
+   - 打开如下2个文件中的require 'oci8'的注释
+     - OneCucumber/features/step_definitions/ios_simulator.rb
+     - OneCucumber/features/step_definitions/android_simulator.rb
+   - 修改OneCucumber/features/support/env.rb中的ORACLE_ADDRESS = '//your.oracle.db.domain.name.com:1521/your-db-name'
 
  - 安装xcode中的iOS模拟器
     - 模拟器安装：安装完成Xcode以后，创建一个新项目进入Xcode主界面，通过菜单[Xcode]-[Preferences…]进入参数设置，选择Downloads页面，下载需要使用的模拟器iOS版本。
