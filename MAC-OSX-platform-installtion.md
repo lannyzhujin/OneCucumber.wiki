@@ -49,8 +49,8 @@ Execute the following command, you will see the deviceName returns from you andr
    - Modify line ORACLE_ADDRESS = '//your.oracle.db.domain.name.com:1521/your-db-name' in OneCucumber/features/support/env.rb file.
 
 ##### - Install iOS simulator in Xcode
-    - Simulator installation: After install your Xcode, click the [Xcode]-[Preferences…] menu, select Downloads tab, download any iOS simulator you want.
-    - Start simulator: Simulator can be start from Xcode main menu or ctrl+click Xcode icon in launch pad.
+ - Simulator installation: After install your Xcode, click the [Xcode]-[Preferences…] menu, select Downloads tab, download any iOS simulator you want.
+ - Start simulator: Simulator can be start from Xcode main menu or ctrl+click Xcode icon in launch pad.
 
 ##### - Download OneCucumber code:
 ```
