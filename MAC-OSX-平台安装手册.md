@@ -3,19 +3,39 @@
  - 安装ruby环境：
     https://www.ruby-lang.org/zh_cn/downloads/
     
- - 安装Cucumber环境：
+ - 安装homebrew，参考http://brew.sh/：
 ```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+ - 安装Cucumber及appium库环境：
+```
+gem update –system
+gem update bundler
+gem uninstall -aIx appium_lib
+gem install --no-rdoc --no-ri appium_lib
+gem install rspec
+brew install node
 gem install cucumber
 ```
 
- - 安装Appium,并启动appium server：
+ - 安装jdk
+
+ - 安装并启动appium server：
 ```
-appium &
+npm install -g appium  # get appium
+npm install wd         # get appium client
+appium &               # start appium
 ```
    或者点击Appium应用程序中的[Launch]按钮
 
  - 安装AndroidSDK
 参考http://developer.android.com/sdk/installing/index.html?pkg=tools 
+
+ - 检查appium环境是否可用，检查结果无错误即可
+```
+appium-doctor
+```
 
  - 连接Android真机或者模拟器
     执行如下命令，可以看到通过USB端口连接的android真机或者已经启动成功的模拟器的deviceName
@@ -23,6 +43,10 @@ appium &
  adb devices
 ```
  
+ - 如果需要Onecucumber访问Oracle的话，[执行Ruby-oci8安装](http://stackoverflow.com/questions/11894194/how-to-install-ruby-oci8)。否则注释掉如下2个文件中的require 'oci8'
+   - OneCucumber/features/step_definitions/ios_simulator.rb
+   - OneCucumber/features/step_definitions/android_simulator.rb
+
  - 安装xcode中的iOS模拟器
     - 模拟器安装：安装完成Xcode以后，创建一个新项目进入Xcode主界面，通过菜单[Xcode]-[Preferences…]进入参数设置，选择Downloads页面，下载需要使用的模拟器iOS版本。
     - 启动模拟器：可以通过Xcode主菜单、ctrl+点击Xcode dock图标等多种方式启动模拟器
