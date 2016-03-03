@@ -2,7 +2,7 @@
 ##### - 安装ruby环境：
     https://www.ruby-lang.org/zh_cn/downloads/
     
-##### - 安装homebrew，参考http://brew.sh/：
+##### - 安装homebrew，参考http://brew.sh/
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
