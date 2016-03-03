@@ -50,8 +50,8 @@ appium-doctor
    - 修改OneCucumber/features/support/env.rb中的ORACLE_ADDRESS = '//your.oracle.db.domain.name.com:1521/your-db-name'
 
 ##### - 安装xcode中的iOS模拟器
-    - 模拟器安装：安装完成Xcode以后，创建一个新项目进入Xcode主界面，通过菜单[Xcode]-[Preferences…]进入参数设置，选择Downloads页面，下载需要使用的模拟器iOS版本。
-    - 启动模拟器：可以通过Xcode主菜单、ctrl+点击Xcode dock图标等多种方式启动模拟器
+ - 模拟器安装：安装完成Xcode以后，创建一个新项目进入Xcode主界面，通过菜单[Xcode]-[Preferences…]进入参数设置，选择Downloads页面，下载需要使用的模拟器iOS版本。
+ - 启动模拟器：可以通过Xcode主菜单、ctrl+点击Xcode dock图标等多种方式启动模拟器
 
 ##### - 下载OneCucumber源码：
 ```
