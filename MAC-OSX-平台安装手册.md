@@ -64,7 +64,6 @@ git clone https://github.com/lannyzhujin/OneCucumber.git
      YOUR-DEVICE:  IDEVICENAME='YOUR-DEVICE'
    - 在OneCucumber/features/support/目录下创建一个新设备的目录及appium.txt文件
      OneCucumber/features/support/YOUR-DEVICE/appium.txt
-
    - 修改appium.txt中的配置
      - 修改被测android应用安装包的.apk
        如将OneCucumber/features/support/nubia-5_0/appium.txt文件中app的配置修改为
