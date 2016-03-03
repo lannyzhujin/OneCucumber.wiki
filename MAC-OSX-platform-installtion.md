@@ -31,6 +31,11 @@ appium &               # start appium
  - Install AndroidSDK
 Please refer to http://developer.android.com/sdk/installing/index.html?pkg=tools 
 
+ - Check if appium environment is good.
+```
+appium-doctor
+```
+
  - Connect real Android phone or simulator
     Execute the following command, you will see the deviceName returns from you android phone or simulator
 ```
