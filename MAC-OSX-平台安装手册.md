@@ -19,7 +19,7 @@ brew install node
 gem install cucumber
 ```
 
- - 安装jdk
+ - 安装jdk1.7或以上
 
  - 安装并启动appium server：
 ```
