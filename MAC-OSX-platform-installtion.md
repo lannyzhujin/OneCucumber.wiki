@@ -1,6 +1,9 @@
 
-##### - Install ruby
-    https://www.ruby-lang.org/en/downloads/
+##### - Verify [Install ruby](https://www.ruby-lang.org/zh_cn/downloads/) environment, 2.0 above is fine：
+```
+ruby --version
+```
+    
 
 ##### - Install homebrew. see http://brew.sh/
 ```
