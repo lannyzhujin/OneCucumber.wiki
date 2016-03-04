@@ -1,6 +1,9 @@
 
-##### - 安装ruby环境：
-    https://www.ruby-lang.org/zh_cn/downloads/
+##### - 确认安装ruby环境, 2.0或以上即可：
+https://www.ruby-lang.org/zh_cn/downloads/
+```
+ruby --version
+```
     
 ##### - 安装homebrew，参考http://brew.sh/
 ```
