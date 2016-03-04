@@ -1,6 +1,5 @@
 
-##### - 确认安装ruby环境, 2.0或以上即可：
-https://www.ruby-lang.org/zh_cn/downloads/
+##### - 确认[安装ruby](https://www.ruby-lang.org/zh_cn/downloads/)环境, 2.0或以上即可：
 ```
 ruby --version
 ```
