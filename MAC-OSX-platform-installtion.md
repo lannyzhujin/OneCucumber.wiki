@@ -31,7 +31,7 @@ appium &               # start appium
    or click the [Launch] button in Appium application
 
 ##### - Install AndroidSDK
-Please refer to http://developer.android.com/sdk/installing/index.html?pkg=tools 
+[Android Setup instruction](http://appium.io/slate/en/master/?ruby#android-setup)
 
 ##### - Check if appium environment is good.
 ```
