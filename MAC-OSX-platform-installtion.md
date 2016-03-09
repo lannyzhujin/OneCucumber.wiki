@@ -11,7 +11,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ```
 ##### - Install Cucumber and appium lib
 ```
-gem update –system
+gem update --system
 gem update bundler
 gem uninstall -aIx appium_lib
 gem install --no-rdoc --no-ri appium_lib
