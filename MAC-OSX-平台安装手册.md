@@ -31,7 +31,7 @@ appium &               # start appium
    或者点击Appium应用程序中的[Launch]按钮
 
 ##### - 安装AndroidSDK
-参考http://developer.android.com/sdk/installing/index.html?pkg=tools 
+[Android 设置指南](http://appium.io/slate/en/master/?ruby#android-setup)
 
 ##### - 检查appium环境是否可用，检查结果无错误即可
 ```
