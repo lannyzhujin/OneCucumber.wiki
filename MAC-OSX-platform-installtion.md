@@ -35,6 +35,7 @@ appium &               # start appium
 
 ##### - Check if appium environment is good.
 ```
+npm install -g appium-doctor 
 appium-doctor
 ```
 
@@ -82,4 +83,3 @@ cucumber -p iphone6s-9_0
 cucumber -p YOUR-DEVICE
 cucumber features/ios_client.feature -p iphone6s-9_0
 ```
-
