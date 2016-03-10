@@ -35,6 +35,7 @@ appium &               # start appium
 
 ##### - 检查appium环境是否可用，检查结果无错误即可
 ```
+npm install appium-doctor -g
 appium-doctor
 ```
 
