@@ -66,12 +66,6 @@ git clone https://github.com/lannyzhujin/OneCucumber.git
    - Create folder named "YOUR-DEVICE" under OneCucumber/features/support/ and add a appium.txt file
      like: OneCucumber/features/support/YOUR-DEVICE/appium.txt
    - Edit configuration in appium.txt
-     - Edit the android .apk installation package path
-       Eg. edit the OneCucumber/features/support/nubia-5_0/appium.txt file
-       app = "/Users/yourusername/Downloads/zcjb-yy.apk"
-     - Edit the iOS .app installation package path
-       Eg. edit the OneCucumber/features/support/iphone6s-9_0/appium.txt file
-       app = "/Users/yourusername/Downloads/zcjb-yy.app"
      - Change the device name of android test
        Eg. change the OneCucumber/features/support/nubia-5_0/appium.txt file
        deviceName = "YOUR_CONNECTED_DEVICE_NAME"
